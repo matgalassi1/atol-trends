@@ -11,7 +11,7 @@ window.LOJA = {
   endereco: "Nº 37 — rua e cidade A CONFIRMAR",
   horario: "Seg a Sex 9h–19h · Sáb 9h–14h (A CONFIRMAR)",
   freteGratisAcima: 499,              // valor em R$ para frete grátis (A CONFIRMAR); use null para desativar
-  marcas: ["Ellus", "Rip Curl", "Richards", "Ficco"],
+  marcas: ["Ellus", "Rip Curl", "Richards", "Fico"],
 
   /*
    * Universo das marcas (página inicial).
@@ -44,7 +44,7 @@ window.LOJA = {
       site: "https://www.richards.com.br/"
     },
     {
-      nome: "Ficco",
+      nome: "Fico",
       slogan: "Novidade na Atol",
       texto: "Peças com conforto e estilo para o dia a dia de verão. Chegando à loja: fale com a gente no WhatsApp para ver os modelos disponíveis.",
       video: "media/ficco-praia.mp4",
