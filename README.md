@@ -51,5 +51,5 @@ Pode ser publicado em qualquer hospedagem estática (Netlify, Vercel, GitHub Pag
 - [ ] Horário de funcionamento, incluindo o horário especial de Natal
 - [ ] Valor mínimo para frete grátis (hoje R$ 499 de exemplo; use `null` para desativar)
 - [ ] Fotos dos produtos. Hoje não há nenhuma (as do Instagram foram removidas) e cada produto mostra um cartão com ícone, marca e tipo. Para adicionar uma foto, coloque o arquivo em `img/` e preencha `imagem: "img/arquivo.jpg"` no produto.
-- [ ] **Fico:** não achei site nem Instagram oficial da marca. Confirmar o que a loja vende dela, o texto, o link e cadastrar os produtos (hoje ela aparece sem peças, com o botão "Consultar modelos").
+- [ ] **Fico:** não achei site nem Instagram oficial da marca. Confirmar o que a loja vende dela, o texto e cadastrar os produtos (hoje ela aparece sem peças, com o botão "Consultar modelos").
 - [ ] Parcelamento: hoje aparece "10x sem juros". Confirmar no PagSeguro.

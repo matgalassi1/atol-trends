@@ -94,7 +94,6 @@
     const ver = n
       ? `<a href="${linkMarca(b.nome)}" class="btn btn-dark">Ver peças ${esc(b.nome)}</a>`
       : `<a href="#" class="btn btn-dark js-whats" data-msg="${esc(`Olá! Quero ver os modelos ${b.nome} disponíveis.`)}">Consultar modelos</a>`;
-    const site = b.site ? `<a href="${esc(b.site)}" class="btn btn-outline-dark" target="_blank" rel="noopener">Site oficial ↗</a>` : "";
     return `
       <article class="story">
         <div class="story-media">
@@ -105,7 +104,7 @@
           <p class="eyebrow dark">${esc(b.slogan)}</p>
           <h3>${esc(b.nome)}</h3>
           <p>${esc(b.texto)}</p>
-          <div class="story-actions">${ver}${site}</div>
+          <div class="story-actions">${ver}</div>
           <p class="count">${n ? `${n} ${n === 1 ? "peça" : "peças"} no catálogo` : "Em breve no catálogo online"}</p>
         </div>
       </article>`;

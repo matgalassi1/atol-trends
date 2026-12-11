@@ -24,32 +24,28 @@ window.LOJA = {
       slogan: "Jeanswear com atitude",
       texto: "Ícone do jeanswear brasileiro, a Ellus traz o espírito urbano e o rock'n'roll para o guarda-roupa: camisetas de logo, polos, jeans e a linha de tênis Ellus Deluxe.",
       video: "media/ellus-urbano.mp4",
-      poster: "media/ellus-urbano.jpg",
-      site: "https://www.ellus.com/"
+      poster: "media/ellus-urbano.jpg"
     },
     {
       nome: "Rip Curl",
       slogan: "The Search",
       texto: "Nascida em 1969 em Torquay, na Austrália, a Rip Curl é sinônimo de surf. Boardshorts, camisetas e acessórios feitos para quem vive o mar.",
       video: "media/ripcurl-surf.mp4",
-      poster: "media/ripcurl-surf.jpg",
-      site: "https://www.ripcurl.com.br/"
+      poster: "media/ripcurl-surf.jpg"
     },
     {
       nome: "Richards",
       slogan: "Lifestyle carioca desde 1974",
       texto: "Moda informal e sofisticada com alma do Rio: shorts de praia da linha Balneário, linho, camisas leves e estampas que vão da areia ao fim de tarde.",
       video: "media/richards-por-do-sol.mp4",
-      poster: "media/richards-por-do-sol.jpg",
-      site: "https://www.richards.com.br/"
+      poster: "media/richards-por-do-sol.jpg"
     },
     {
       nome: "Fico",
       slogan: "Novidade na Atol",
       texto: "Peças com conforto e estilo para o dia a dia de verão. Chegando à loja: fale com a gente no WhatsApp para ver os modelos disponíveis.",
       video: "media/ficco-praia.mp4",
-      poster: "media/ficco-praia.jpg",
-      site: ""
+      poster: "media/ficco-praia.jpg"
     }
   ]
 };
